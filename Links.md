@@ -7,8 +7,10 @@
 ***
 
 * [Tesseract project home page](https://code.google.com/p/tesseract-ocr/)
+* [Tesseract Google Group](https://groups.google.com/forum/#!forum/tesseract-ocr)
 * [How to build Tesseract 3.03 with Visual Studio 2013](http://vorba.ch/2014/tesseract-3.03-vs2013.html)
 * [Tesseract 3.03 for Windows](http://emop.tamu.edu/Installing-Tesseract-Windows8)
+* [sk-spell.sk - Articles and extended documentation on tesseract](http://www.sk-spell.sk.cx/tesseract-ocr-en)
 
 ***
 
