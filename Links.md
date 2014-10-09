@@ -16,3 +16,7 @@
 
 * [Imagemagick Software Suite](http://www.imagemagick.org/)
 * [Textcleaner Script for Imagemagick](http://www.fmwconcepts.com/imagemagick/textcleaner/index.php)
+
+***
+
+* [Collection of stop words in 29 languages](https://code.google.com/p/stop-words/)
