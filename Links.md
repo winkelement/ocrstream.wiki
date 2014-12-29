@@ -14,6 +14,7 @@
 * [Tesseract 3.03 for Windows](http://emop.tamu.edu/Installing-Tesseract-Windows8)
 * [sk-spell.sk - Articles and extended documentation on tesseract](http://www.sk-spell.sk.cx/tesseract-ocr-en)
 * [PRINT_R - Blog focused on OCR and tesseract](http://printalert.wordpress.com/)
+* [Boxedit - A web-based editor for Tesseract box files](https://github.com/danvk/boxedit/)
 
 ***
 ##### Imagemagick
