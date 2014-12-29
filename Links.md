@@ -1,22 +1,25 @@
-# Useful Links
+## Links & Resources
+
+##### Resourcespace DAM
 * [Resourcespace Open Source Digital Asset Management](http://www.resourcespace.org/)
 * [Resourcespace Wiki](http://wiki.resourcespace.org/index.php/Main_Page)
 * [Resourcespace Google Group](https://groups.google.com/forum/#!forum/resourcespace)
 * [Resourcespace SVN](http://svn.resourcespace.org/)
 
 ***
-
+##### Tesseract OCR
 * [Tesseract project home page](https://code.google.com/p/tesseract-ocr/)
 * [Tesseract Google Group](https://groups.google.com/forum/#!forum/tesseract-ocr)
 * [How to build Tesseract 3.03 with Visual Studio 2013](http://vorba.ch/2014/tesseract-3.03-vs2013.html)
 * [Tesseract 3.03 for Windows](http://emop.tamu.edu/Installing-Tesseract-Windows8)
 * [sk-spell.sk - Articles and extended documentation on tesseract](http://www.sk-spell.sk.cx/tesseract-ocr-en)
+* [PRINT_R - Blog focused on OCR and tesseract](http://printalert.wordpress.com/)
 
 ***
-
+##### Imagemagick
 * [Imagemagick Software Suite](http://www.imagemagick.org/)
 * [Textcleaner Script for Imagemagick](http://www.fmwconcepts.com/imagemagick/textcleaner/index.php)
 
 ***
-
+##### Misc
 * [Collection of stop words in 29 languages](https://code.google.com/p/stop-words/)
