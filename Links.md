@@ -24,3 +24,4 @@
 ***
 ##### Misc
 * [Collection of stop words in 29 languages](https://code.google.com/p/stop-words/)
+* [ocrevalUAtion: Tool for evaluating OCR accuracy](https://github.com/impactcentre/ocrevalUAtion)
